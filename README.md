@@ -1,13 +1,16 @@
 # Kairos Financial HS — Quantitative Wealth & Personal ERP Architecture
 
 [![Live WebApp](https://img.shields.io/badge/Live%20Platform-kairos.khuman.app-10b981)](https://kairos.khuman.app)
-[![Ecosystem](https://img.shields.io/badge/Ecosystem-K--HS%20%2F%2F%20Human%20System-0ea5e9)](https://github.com/gerardofrancescocesta-bot/K-Human-System)
-[![Origin](https://img.shields.io/badge/Origin-Kairos%20v1%20Alpha%20Archive-64748b)](https://github.com/gerardofrancescocesta-bot/Kairos-Financial-OS)
+[![Ecosystem](https://img.shields.io/badge/Ecosystem-K--HS%20%2F%2F%20Human%20System-0ea5e9)](https://github.com/gerardofcesta/K-Human-System)
+[![Origin](https://img.shields.io/badge/Origin-Kairos%20v1%20Alpha%20Archive-64748b)](https://github.com/gerardofcesta/Kairos-Financial-OS)
 [![Security](https://img.shields.io/badge/Vault-AES--256--GCM%20%2B%20Argon2id-16a34a)](docs/CRYPTOGRAPHIC_VAULT_AND_GDPR.md)
 
-**Kairos Financial HS** is a multi-tenant quantitative personal ERP and capital-allocation workstation within the **[K-HS // Human System](https://khuman.app)** ecosystem. Originating years ago from the [KAIROS v1 Alpha prototype](https://github.com/gerardofrancescocesta-bot/Kairos-Financial-OS), it unifies **cashflow accounting, Italian fiscal/tax reserve modeling, multi-factor portfolio diagnostics, and lifecycle asset simulations** inside a hardened FastAPI + React 18 architecture.
+**Kairos Financial HS** is a multi-tenant quantitative personal ERP and capital-allocation workstation within the **[K-HS // Human System](https://khuman.app)** ecosystem. Originating years ago from the [KAIROS v1 Alpha prototype](https://github.com/gerardofcesta/Kairos-Financial-OS), it unifies **cashflow accounting, Italian fiscal/tax reserve modeling, multi-factor portfolio diagnostics, and lifecycle asset simulations** inside a hardened FastAPI + React 18 architecture.
 
-> **Public Showcase Scope:** **Kairos Financial HS** is currently accessible in **open public beta** at [**`https://kairos.khuman.app`**](https://kairos.khuman.app) ahead of commercial licensing. Application source code is proprietary; this repository provides **in-depth engineering documentation of its quantitative models, deterministic ingestion pipelines, and cryptographic security controls**.
+> **Public Showcase & Instant Verification Assets (Zero Code Exposure):** **Kairos Financial HS** is an active commercial-track platform accessible in **open public beta** at [**`https://kairos.khuman.app`**](https://kairos.khuman.app). While production source code remains proprietary, recruiters, analysts, and institutional reviewers can evaluate the platform immediately through three open assets:
+> 1. **1-Click Live Guest Sandbox (No Signup):** [**`https://kairos.khuman.app/?demo=1`**](https://kairos.khuman.app/?demo=1) — Loads an isolated UCITS ETF + Italian F24/INPS + Mortgage & Auto TCO portfolio in 2 seconds.
+> 2. **Methodology Whitepaper (PDF):** [**`docs/papers/Kairos_Methodology_Whitepaper.pdf`**](docs/papers/Kairos_Methodology_Whitepaper.pdf) — Complete mathematical derivations (APT 4-factor decomposition, CAPM/SML, Monte Carlo sequence-of-returns, statutory F24/INPS accrual partitioning, and Newton-Raphson effective TAEG / Auto TCO opportunity cost).
+> 3. **Sample Institutional Wealth & Risk Report (PDF):** [**`docs/papers/Kairos_Sample_Institutional_Wealth_Report.pdf`**](docs/papers/Kairos_Sample_Institutional_Wealth_Report.pdf) — Executive Private Wealth & Post-Tax Liquidity Fact Sheet generated on simulated client data.
 
 ---
 
@@ -81,8 +84,10 @@ $$h_{\mathrm{tx}} = \mathrm{SHA256}\big(\mathrm{AccountID} \,\|\, \mathrm{ISODat
 
 ---
 
-## Technical Deep-Dives
+## Institutional Papers & Technical Deep-Dives
 
+* [`docs/papers/Kairos_Methodology_Whitepaper.pdf`](docs/papers/Kairos_Methodology_Whitepaper.pdf) — Quantitative & Fiscal Methodology Whitepaper (APT/SML, Monte Carlo Drawdown, F24/INPS Net Liquidity, Auto TCO 2.0)
+* [`docs/papers/Kairos_Sample_Institutional_Wealth_Report.pdf`](docs/papers/Kairos_Sample_Institutional_Wealth_Report.pdf) — Sample Private Wealth & Fiscal Risk Fact Sheet (Simulated Advisory Client)
 * [`docs/QUANTITATIVE_ENGINES.md`](docs/QUANTITATIVE_ENGINES.md) — Mathematical formulations for SML/APT, Auto TCO 2.0 opportunity cost, TAN/TAEG, and FIRE 2.0
 * [`docs/CRYPTOGRAPHIC_VAULT_AND_GDPR.md`](docs/CRYPTOGRAPHIC_VAULT_AND_GDPR.md) — Dual-Slot `AES-256-GCM` key hierarchy, `Argon2id` parameters, fuzzing defenses, and GDPR lifecycle
-* **Live Platform:** [**`https://kairos.khuman.app`**](https://kairos.khuman.app) · **Ecosystem:** [**`https://khuman.app`**](https://khuman.app)
+* **1-Click Guest Sandbox:** [**`https://kairos.khuman.app/?demo=1`**](https://kairos.khuman.app/?demo=1) · **Dedicated Landing:** [**`https://khuman.app/en/kairos`**](https://khuman.app/en/kairos)
