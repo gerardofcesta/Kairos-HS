@@ -16,20 +16,20 @@
 ```mermaid
 flowchart LR
     subgraph CLIENT["Adaptive Zero-Sourcemap Surfaces"]
-        DESK["Desktop Analytical Workstation (>=1024px)\nFull Quant Lab, Multi-Column Ledgers & Simulators"]
-        MOB["Mobile Companion (<768px)\n4-Tab Synthesis, Patrimony Cards & Quick Entry"]
+        DESK["Desktop Workstation (>=1024px) — Quant Lab, Ledgers & Simulators"]
+        MOB["Mobile Companion (<768px) — 4-Tab Synthesis, Patrimony & Quick Entry"]
     end
 
     subgraph CORE["Kairos Domain & Quantitative Core (FastAPI)"]
-        AUTH["Multi-User Auth & GDPR Gate\nArgon2id · Anti-CSRF · Invite Engine · Art. 17/20"]
-        INGEST["Universal Bank Importer\nMulti-Encoding CSV/XLSX · SHA-256 tx_hash Dedup"]
-        TAX["Fiscal & Liquidity Engine\nReal Net Spendable (Net of F24/INPS) · Vampire Subscriptions"]
-        QUANT["Quantitative & Lifecycle Lab\nSML/APT · FIRE 2.0 · TAN/TAEG Mortgage · Auto TCO 2.0"]
+        AUTH["Multi-User Auth & GDPR Gate — Argon2id · Anti-CSRF · Art. 17/20"]
+        INGEST["Universal Bank Importer — CSV/XLSX · SHA-256 Deduplication"]
+        TAX["Fiscal & Liquidity Engine — Real Net Spendable (Net of F24/INPS)"]
+        QUANT["Quantitative & Lifecycle Lab — SML/APT · FIRE 2.0 · TAN/TAEG · Auto TCO 2.0"]
     end
 
     subgraph VAULT["Storage & Cryptographic Layer"]
         DB[("SQLite WAL + Alembic Migrations")]
-        ENC["Dual-Slot AES-256-GCM Vault\n(OS Keyring + 24-Word Argon2id Recovery)"]
+        ENC["Dual-Slot AES-256-GCM Vault — OS Keyring + 24-Word Argon2id Recovery"]
     end
 
     DESK --> AUTH
@@ -50,7 +50,9 @@ flowchart LR
 ### 1. Real Net Spendable Liquidity (*Spendibili Reali Netto F24/INPS*)
 Traditional personal finance trackers display raw checking-account balances, creating severe tax-cliff illusions for freelancers, sole proprietors (*Regime Forfettario / Ordinario*), and students/workers with mixed income streams.
 - **Kairos Fiscal Engine:** Continuously partitions gross inflows into statutory tax and social-security reserves (**F24 / INPS calendar accruals**), committed fixed obligations, and **True Net Spendable Liquidity**:
-  $$\text{Spendable}_{\text{net}}(t) = \text{LiquidCash}(t) - \sum_{k \in \text{F24/INPS}} \text{AccruedTax}_k(t) - \text{CommittedBuffer}(t)$$
+
+$$\mathrm{Spendable}_{\mathrm{net}}(t) = \mathrm{LiquidCash}(t) - \sum_{k \in \mathrm{F24/INPS}} \mathrm{AccruedTax}_k(t) - \mathrm{CommittedBuffer}(t)$$
+
 - **Subscription Vampire Detector:** Identifies recurring fixed drains, annualized compounding drag, and `< 100 ms` **"Can I Afford It?"** impulse/major-purchase sustainability checks.
 
 ### 2. Multi-Factor Portfolio Diagnostics (`SML`, `APT` & `FIRE 2.0`)
@@ -64,7 +66,9 @@ Traditional personal finance trackers display raw checking-account balances, cre
 ### 4. Universal Offline Bank Importer (`SHA-256` Idempotent Deduplication)
 - Parses heterogeneous Italian and European bank/broker exports (`CSV`, `XLSX`, `FatturaPA XML` hardened against XXE/fuzzing) across `UTF-8`, `UTF-8-BOM`, `CP1252`, and `ISO-8859-15` encodings.
 - Computes a canonical transaction fingerprint:
-  $$\text{tx\_hash} = \operatorname{SHA-256}\!\big(\text{AccountID} \,\|\, \text{ISO\_Date} \,\|\, \text{SignedCents} \,\|\, \text{NormalizedPayee} \,\|\, \text{OrdinalSeq}\big)$$
+
+$$h_{\mathrm{tx}} = \mathrm{SHA256}\big(\mathrm{AccountID} \,\|\, \mathrm{ISODate} \,\|\, \mathrm{SignedCents} \,\|\, \mathrm{NormalizedPayee} \,\|\, \mathrm{OrdinalSeq}\big)$$
+
   guaranteeing **100% idempotent re-imports** with zero duplicate ledger entries and deterministic local auto-categorization rules.
 
 ---

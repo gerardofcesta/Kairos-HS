@@ -22,10 +22,14 @@ where:
 Given principal $L$, nominal annual rate $\text{TAN}$, periodicity $m = 12$, upfront fees $F_0$ (origination, appraisal, *imposta sostitutiva*), and recurring per-installment collection/insurance costs $f_t$:
 
 1. **Constant Installment ($R$):**
-   $$R = L \cdot \frac{i (1 + i)^N}{(1 + i)^N - 1}, \qquad i = \frac{\text{TAN}}{12}$$
-2. **Effective Annual Percentage Rate ($\text{TAEG}$):** Solved numerically via Newton-Raphson / Brent root-finding for internal rate $r^*$ satisfying:
-   $$L - F_0 = \sum_{t=1}^{N} \frac{R + f_t}{(1 + r^*)^{t / 12}}$$
-3. **Household & Employee Sustainability Gate:** Evaluates $\text{DTI} = (R + f_t + D_{\text{existing}}) / Y_{\text{net,monthly}}$ against banking underwriting thresholds ($\le 30\%\text{–}35\%$) and post-installment subsistence floors.
+
+$$R = L \cdot \frac{i (1 + i)^N}{(1 + i)^N - 1}, \qquad i = \frac{\mathrm{TAN}}{12}$$
+
+2. **Effective Annual Percentage Rate ($\mathrm{TAEG}$):** Solved numerically via Newton-Raphson / Brent root-finding for internal rate $r^*$ satisfying:
+
+$$L - F_0 = \sum_{t=1}^{N} \frac{R + f_t}{(1 + r^*)^{t / 12}}$$
+
+3. **Household & Employee Sustainability Gate:** Evaluates $\mathrm{DTI} = (R + f_t + D_{\mathrm{existing}}) / Y_{\mathrm{net}}$ against banking underwriting thresholds ($\le 30\%$ to $35\%$) and post-installment subsistence floors.
 
 ---
 

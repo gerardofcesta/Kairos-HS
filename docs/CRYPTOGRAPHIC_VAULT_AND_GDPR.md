@@ -6,7 +6,7 @@ To protect sensitive wealth records in standalone/vault deployments without risk
 
 ```mermaid
 flowchart TB
-    DEK["256-bit Master Data Encryption Key (DEK)\n(CSPRNG generated, never stored in plaintext)"]
+    DEK["256-bit Master Data Encryption Key (DEK) — CSPRNG, Never Plaintext on Disk"]
 
     subgraph SLOT1["Slot A — Seamless Daily Unlock"]
         OSK["OS Native Keyring / Credential Store"]
